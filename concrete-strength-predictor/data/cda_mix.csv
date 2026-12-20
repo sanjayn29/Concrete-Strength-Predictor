@@ -1,0 +1,6 @@
+mix_id,cda_percent,fibre_percent,water,cement,fine_aggregate,coarse_aggregate,cda_kg,fibre_kg
+C1,0,0,191,425,659,1131,0,0
+C2,5,0,191,403.75,659,1131,21.25,0
+C3,10,0,191,382.5,659,1131,42.50,0
+C4,15,0,191,361.25,659,1131,63.75,0
+C5,20,0,191,340,659,1131,85.00,0
