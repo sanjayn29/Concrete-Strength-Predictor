@@ -172,3 +172,22 @@ python -m pytest -v
 5. **Why is 7-day fibre strength "estimated"?** We tested fibre cubes only at 28 days. The optional 7-day value scales the 28-day result by the 7/28-day ratio of the 10 % CDA mix (0.60). It is an assumption and is labelled so.
 6. **Why no prediction for 15 % CDA + fibre?** We never cast that mix, so any number would be a guess.
 7. **What are the main findings?** More CDA lowers compressive strength (32.67 → 25.39 MPa at 28 days). More fibre at 10 % CDA also lowers compressive strength (30.24 → 23.26 MPa). Fibre does improve split tensile and flexural strength (Tables 7.6 and 7.7).
+
+
+# 👨‍💻 Author
+
+**Sanjay N**
+
+🚀 Freelancer
+
+🐙 Email: sanjayn29.aiml@gmail.com
+
+🌐 Portfolio: https://sanjayn.me
+
+💼 LinkedIn: https://linkedin.com/in/sanjayn29
+
+---
+
+## ⭐ Support
+
+If you find this repository useful, please give it a ⭐ on GitHub.
